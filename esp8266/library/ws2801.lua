@@ -20,6 +20,7 @@ function ws2801.init(pin_clk, pin_data) end
 ---   - `B1` the first pixel's blue channel value (0-255) \
 ---    ... You can connect a lot of WS2801...
 ---   - `R2`, `G2`, `B2` are the next WS2801's Red, Green, and Blue channel values
----- a `pixbuf` object containing the bytes to send. The pixbuf's type is not checked!
+---- a `pixbuf` object containing the bytes to send. The pixbuf's type is not checked!\
+---The buffer must be a basic `pixbuf` and not a slice of an underlying buffer.
 ---@return nil
 function ws2801.write(data) end

@@ -13,7 +13,8 @@ apa102 = {}
 --- - B1 - the first pixel's Blue channel (0-255)
 --- - G1 - the first pixel's Green channel (0-255)
 --- - R1 - the first pixel's Red channel (0-255) ... You can connect a lot of APA102 ...\
----A2, B2, G2, R2 are the next APA102s Intensity,\
----Blue, Green and Red channel parameters
+---A2, B2, G2, R2 are the next APA102s Intensity,
+---Blue, Green and Red channel parameters\
+---If a `pixbuf`, the payload must be a basic 'pixbuf` and not a slice of an underlying buffer.
 ---@return nil
 function apa102.write(data_pin, clock_pin, data) end
